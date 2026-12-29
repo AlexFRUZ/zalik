@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>За лаштунками кіно</title>
+  <meta name="description" content="Як світло, знімальна група, звук і грим перетворюють знімальний майданчик на кіно.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314191d'/%3E%3Cpath d='M0 0h6l-6 10zM12 0h8l-6 10H6zM26 0h6v3l-4 7h-8z' fill='%23ffb454'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#menu" data-bs-root-margin="0px 0px -60%" tabindex="0">
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="menu" aria-label="Головне меню">
+  <div class="container">
+    <a class="navbar-brand" href="#top">За лаштунками</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Відкрити меню">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#light">Світло</a></li>
+        <li class="nav-item"><a class="nav-link" href="#crew">Майданчик</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sound">Звук</a></li>
+        <li class="nav-item"><a class="nav-link" href="#illusion">Ілюзія</a></li>
+        <li class="nav-item"><a class="nav-link" href="#video">Відео</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ГОЛОВНИЙ ЕКРАН -->
+<header class="hero" id="top">
+  <img class="hero-img" src="https://images.unsplash.com/photo-1612544409025-e1f6a56c1152?auto=format&fit=crop&w=2000&q=80" alt="Знімальна група працює у великому павільйоні серед прожекторів і камер" fetchpriority="high">
+  <div class="container hero-body">
+    <h1>За лаштунками кіно</h1>
+    <p class="lead">Глядач бачить лише те, що потрапило в кадр. Тут ідеться про решту: прожектори, дим, селеру замість зламаних кісток і людей, які все це вигадали.</p>
+    <div class="d-flex flex-wrap gap-3">
+      <a class="btn btn-lamp" href="#video">Дивитися відео</a>
+      <a class="btn btn-line" href="#light">Увімкнути світло</a>
+    </div>
+  </div>
+  <div class="stripes" aria-hidden="true"></div>
+</header>
+
+<main>
+<!-- СВІТЛО -->
+<section class="block" id="light">
+  <div class="container">
+    <div class="row g-4 g-lg-5 align-items-center">
+      <div class="col-lg-7">
+        <figure class="lamp m-0">
+          <img src="https://images.unsplash.com/photo-1497015289639-54688650d173?auto=format&fit=crop&w=1400&q=80" alt="Кінокамера крупним планом, на її екрані видно людину біля книжкової шафи" loading="lazy">
+          <div class="gel" id="gel"></div>
+          <output class="kelvin" id="kelvin" for="temp">5600 K</output>
+        </figure>
+      </div>
+      <div class="col-lg-5">
+        <h2>Світло задає настрій раніше за акторів</h2>
+        <p>Колір світла вимірюють у кельвінах. Що менше число, то тепліший кадр. Посуньте повзунок і подивіться, як та сама сцена стає іншою.</p>
+        <label class="form-label" for="temp">Колірна температура</label>
+        <input type="range" class="form-range" id="temp" min="2000" max="9000" step="100" value="5600">
+        <p class="mood" id="mood" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ЛІЧИЛЬНИК -->
+<section class="count" aria-label="Кадри у фільмі">
+  <div class="container">
+    <p class="count-num" id="frames" data-to="172800">172 800</p>
+    <p class="count-text">кадрів у двогодинному фільмі. Стандартна швидкість кіно – 24 кадри за секунду, і кожен із них хтось освітив, зняв і змонтував.</p>
+  </div>
+</section>
+
+<!-- МАЙДАНЧИК -->
+<section class="block dark" id="crew">
+  <div class="container">
+    <h2>Один кадр, десятки людей довкола</h2>
+    <div id="slides" class="carousel slide" aria-label="Фото зі знімальних майданчиків">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://images.unsplash.com/photo-1632187981988-40f3cbaeef5e?auto=format&fit=crop&w=1600&q=80" alt="Група з камерами й моніторами навколо людини на стільці в цегляному лофті" loading="lazy">
+          <p><b>Режисер</b> стежить за сценою на моніторі. Він оцінює не те, що відбувається в кімнаті, а те, що бачить камера.</p>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1658042250011-2dd5c9b514c8?auto=format&fit=crop&w=1600&q=80" alt="Чорно-біле фото павільйону: силуети людей на тлі освітленої білої стіни" loading="lazy">
+          <p><b>Гафер</b> керує світлом. Великий світильник під стелею дає м’яке світло майже без різких тіней.</p>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=1600&q=80" alt="Знімальна група біля дерев’яної крамниці в стилі вестерну" loading="lazy">
+          <p><b>Художник-постановник</b> створює світ фільму. Від цілого містечка часто потрібні лише фасади.</p>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1580746353748-e7b3febae39a?auto=format&fit=crop&w=1600&q=80" alt="Люди переносять велику раму через задимлене поле в пустелі" loading="lazy">
+          <p><b>Спецефекти на майданчику</b> – це дим, пил, дощ і вітер. У задимленому повітрі стають видимими промені світла.</p>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1603126004251-d01882b9bfd3?auto=format&fit=crop&w=1600&q=80" alt="Силует оператора з камерою в синьому світлі" loading="lazy">
+          <p><b>Оператор-постановник</b> разом із режисером вирішує, звідки дивитиметься глядач і що залишиться в темряві.</p>
+        </div>
+      </div>
+      <div class="slide-nav">
+        <button type="button" data-bs-target="#slides" data-bs-slide="prev" aria-label="Попереднє фото">←</button>
+        <span id="slideNo" aria-live="polite">1 / 5</span>
+        <button type="button" data-bs-target="#slides" data-bs-slide="next" aria-label="Наступне фото">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ЗВУК -->
+<section class="block" id="sound">
+  <div class="container">
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-6">
+        <h2>Те, що ви чуєте, часто записали на кухні</h2>
+        <p>Кроки, шелест одягу, удари здебільшого дописують після зйомок. Це робота фолі-артистів, яких назвали на честь Джека Фолі, піонера цієї справи. Спробуйте вгадати, що звучить насправді.</p>
+        <div class="accordion" id="foley">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="false" aria-controls="f1">Хрускіт зламаних кісток</button></h3>
+            <div id="f1" class="accordion-collapse collapse" data-bs-parent="#foley"><div class="accordion-body">Стебло селери. Його ламають або скручують просто біля мікрофона.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false" aria-controls="f2">Стукіт кінських копит</button></h3>
+            <div id="f2" class="accordion-collapse collapse" data-bs-parent="#foley"><div class="accordion-body">Дві половинки кокоса, якими постукують по твердій поверхні або по землі в ящику.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false" aria-controls="f3">Кроки по снігу</button></h3>
+            <div id="f3" class="accordion-collapse collapse" data-bs-parent="#foley"><div class="accordion-body">Кукурудзяний крохмаль. Якщо стискати торбинку з ним, він рипить, наче сніг у мороз.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4" aria-expanded="false" aria-controls="f4">Помах пташиних крил</button></h3>
+            <div id="f4" class="accordion-collapse collapse" data-bs-parent="#foley"><div class="accordion-body">Пара шкіряних рукавичок, якими швидко змахують у повітрі.</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img class="photo tall" src="https://images.unsplash.com/photo-1767570928868-6f7b41b94502?auto=format&fit=crop&w=1200&q=80" alt="Рука на професійному мікшерному пульті" loading="lazy">
+      </div>
+    </div>
+    <div class="row g-4 g-lg-5 align-items-center clap">
+      <div class="col-md-6">
+        <img class="photo" src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=80" alt="Руки тримають кінохлопавку на тлі пустелі" loading="lazy">
+      </div>
+      <div class="col-md-6">
+        <h3>Навіщо клацати хлопавкою</h3>
+        <p class="mb-0">Звук і зображення зазвичай пишуть на різні пристрої. Удар хлопавки видно в кадрі й чутно на доріжці, тож монтажер суміщає обидва записи саме за ним. Написи підказують номер сцени та дубля.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ІЛЮЗІЯ -->
+<section class="block mist" id="illusion">
+  <div class="container">
+    <h2>Три способи обдурити око</h2>
+    <div class="row g-4 g-lg-5">
+      <div class="col-md-7">
+        <img class="photo wide" src="https://images.unsplash.com/photo-1576756373655-ce09d738c78c?auto=format&fit=crop&w=1400&q=80" alt="Палітра гриму, пензлі та флакони на столі" loading="lazy">
+        <h3>Грим</h3>
+        <p>Рани, старість і монстрів ліплять із силікону та спіненого латексу. Накладку виготовляють за зліпком обличчя актора, а потім приклеюють і розфарбовують під колір шкіри.</p>
+      </div>
+      <div class="col-md-5">
+        <img class="photo wide" src="https://images.unsplash.com/photo-1754435619365-ee0c7f638622?auto=format&fit=crop&w=1100&q=80" alt="Монітор із доріжками проєкту на робочому столі" loading="lazy">
+        <h3>Монтаж</h3>
+        <p>Удар і падіння можна зняти в різні дні. Якщо склейка потрапляє на рух, глядач її не помічає.</p>
+        <h3>Реквізит</h3>
+        <p class="mb-0">Пляшки для бійок відливають із крихкої смоли, а колись робили з цукру. Вони розлітаються ефектно й значно безпечніші за скло.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ВІДЕО -->
+<section class="block dark" id="video">
+  <div class="container">
+    <h2>Подивіться, як це роблять</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <button class="vid" type="button" data-id="I_XJSaWMMo0" data-title="F1 The Movie: за лаштунками візуальних ефектів">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/I_XJSaWMMo0/hqdefault.jpg" alt="" loading="lazy"></span>
+          <span class="vt">«F1»: ефекти, яких не видно</span><span class="va">Apple TV</span>
+        </button>
+      </div>
+      <div class="col-md-6">
+        <button class="vid" type="button" data-id="0GPGfDCZ1EE" data-title="Як створюють звуки для улюблених фільмів">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/0GPGfDCZ1EE/hqdefault.jpg" alt="" loading="lazy"></span>
+          <span class="vt">Як створюють звуки для фільмів</span><span class="va">WIRED</span>
+        </button>
+      </div>
+      <div class="col-md-6">
+        <button class="vid" type="button" data-id="FRpIk7yd2RA" data-title="Як роблять реквізит, що б’ється">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/FRpIk7yd2RA/hqdefault.jpg" alt="" loading="lazy"></span>
+          <span class="vt">Реквізит, який має розбитися</span><span class="va">Insider</span>
+        </button>
+      </div>
+      <div class="col-md-6">
+        <button class="vid" type="button" data-id="nTBsOxRQ91U" data-title="Як гример перетворює акторів на зомбі">
+          <span class="thumb"><img src="https://i.ytimg.com/vi/nTBsOxRQ91U/hqdefault.jpg" alt="" loading="lazy"></span>
+          <span class="vt">Як гример перетворює акторів на зомбі</span><span class="va">Insider</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="stripes" aria-hidden="true"></div>
+  <div class="container">
+    <p class="author">Іващук<br>група 2506ро</p>
+    <p class="credits">Фото: <a href="https://unsplash.com/s/photos/film-set">Unsplash</a>. Відео: Apple TV, WIRED, Insider на YouTube.</p>
+    <a class="up" href="#top">Нагору ↑</a>
+  </div>
+</footer>
+
+<!-- МОДАЛЬНЕ ВІКНО З ВІДЕО -->
+<div class="modal fade" id="player" tabindex="-1" aria-labelledby="playerTitle" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title" id="playerTitle"></h2>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Закрити"></button>
+      </div>
+      <div class="ratio ratio-16x9" id="playerBox"></div>
+      <a class="yt" id="ytLink" target="_blank" rel="noopener">Відкрити на YouTube</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
